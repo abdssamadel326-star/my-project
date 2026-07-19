@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Contactez ElectroExpress pour vos dépannages et installations électriques." />
+    <title>Contact | ElectroExpress</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/variables.css" />
+    <link rel="stylesheet" href="../css/utilities.css" />
+    <link rel="stylesheet" href="../css/layout.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Aller au contenu</a>
+    <header class="site-header">
+      <div class="container nav-shell">
+        <a class="brand" href="index.html" aria-label="ElectroExpress accueil">
+          <span class="brand-mark">⚡</span>
+          <span class="brand-text">
+            <strong>ElectroExpress</strong>
+            <small>Électricien professionnel</small>
+          </span>
+        </a>
+        <button class="nav-toggle" aria-expanded="false" aria-label="Ouvrir le menu">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="site-nav" aria-label="Navigation principale">
+          <a class="nav-link" href="index.html">Accueil</a>
+          <a class="nav-link" href="about.html">À propos</a>
+          <a class="nav-link" href="services.html">Services</a>
+          <a class="nav-link" href="gallery.html">Réalisations</a>
+          <a class="nav-link" href="testimonials.html">Avis</a>
+          <a class="nav-link active" href="contact.html">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <a class="btn btn-small btn-outline" href="tel:+33672012455">📞 672 012 455</a>
+          <button class="theme-toggle" type="button" aria-label="Basculer le thème">
+            <span class="theme-toggle__icon">☀️</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="section hero-inner">
+        <div class="container hero-inner__content reveal">
+          <p class="eyebrow">Contact</p>
+          <h1>Nous sommes disponibles 24h/24 pour vos urgences électriques.</h1>
+          <p>Contactez-nous dès maintenant pour un dépannage ou un devis gratuit.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container contact-grid">
+          <div class="contact-card reveal">
+            <h2>Coordonnées d'urgence</h2>
+            <ul>
+              <li><strong>📞 Téléphone :</strong> 672 012 455</li>
+              <li><strong>✉️ Email :</strong> contact@electroexpress.fr</li>
+              <li><strong>📍 Zone d'intervention :</strong> Toute la région</li>
+              <li><strong>🕐 Disponibilité :</strong> 24h/24, 7j/7</li>
+            </ul>
+            <div class="map-placeholder">Carte Google Maps à intégrer ici</div>
+          </div>
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <h2>Envoyez-nous un message</h2>
+            <div class="form-group">
+              <label for="name">Nom</label>
+              <input id="name" name="name" type="text" required />
+              <p class="error-message" data-error-for="name"></p>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required />
+              <p class="error-message" data-error-for="email"></p>
+            </div>
+            <div class="form-group">
+              <label for="phone">Téléphone</label>
+              <input id="phone" name="phone" type="tel" />
+            </div>
+            <div class="form-group">
+              <label for="message">Décrivez votre problème électrique</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+              <p class="error-message" data-error-for="message"></p>
+            </div>
+            <button class="btn" type="submit">Envoyer</button>
+            <p class="form-success" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="section section-muted">
+        <div class="container faq-section">
+          <div class="section-heading reveal">
+            <p class="eyebrow">FAQ</p>
+            <h2>Questions fréquentes</h2>
+          </div>
+          <div class="faq-list reveal">
+            <article class="faq-item">
+              <button type="button" aria-expanded="false">
+                <span>Combien coûte un dépannage ?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>Le coût dépend de l'intervention. Nous vous proposons un devis gratuit après diagnostic.</p>
+              </div>
+            </article>
+            <article class="faq-item">
+              <button type="button" aria-expanded="false">
+                <span>Êtes-vous disponible le week-end ?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>Oui, nous intervenons 24h/24, 7j/7, y compris les jours fériés.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand footer-brand" href="index.html">
+            <span class="brand-mark">⚡</span>
+            <span class="brand-text">
+              <strong>ElectroExpress</strong>
+              <small>Électricien professionnel</small>
+            </span>
+          </a>
+          <p>Dépannage électrique, installations et réparations garanties par un professionnel certifié.</p>
+        </div>
+        <div>
+          <h3>Navigation</h3>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="about.html">À propos</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Coordonnées</h3>
+          <ul>
+            <li>📞 672 012 455</li>
+            <li>✉️ contact@electroexpress.fr</li>
+            <li>📍 Toute la région</li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>© 2026 ElectroExpress. Tous droits réservés.</p>
+      </div>
+    </footer>
+
+    <button class="scroll-top" type="button" aria-label="Retour en haut">↑</button>
+
+    <script src="../js/navigation.js"></script>
+    <script src="../js/scroll.js"></script>
+    <script src="../js/animations.js"></script>
+    <script src="../js/gallery.js"></script>
+    <script src="../js/form.js"></script>
+    <script src="../js/main.js"></script>
+  </body>
+</html>

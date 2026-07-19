@@ -1,0 +1,13 @@
+body {
+  background: radial-gradient(circle at top left, rgba(54, 93, 255, 0.12), transparent 28%), var(--color-bg);
+}
+
+::selection {
+  background: rgba(54, 93, 255, 0.25);
+  color: var(--color-text);
+}
+
+body.dark .hero-card img,
+body.dark .gallery-card img {
+  filter: brightness(0.9);
+}
